@@ -10,11 +10,17 @@
 
 <br/>
 
-<a href="https://github.com/BREJJNEVV" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
 <a href="https://t.me/wexboii" target="_blank">
   <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+</a>
+<a href="https://wa.me/79112900925" target="_blank">
+  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+</a>
+<a href="https://vk.com/ishnyakin" target="_blank">
+  <img src="https://img.shields.io/badge/VK-0077FF?style=for-the-badge&logo=vk&logoColor=white" alt="VK" />
+</a>
+<a href="https://hh.ru/resume/ВАШ_ID_РЕЗЮМЕ" target="_blank">
+  <img src="https://img.shields.io/badge/HeadHunter-D6001C?style=for-the-badge&logo=headhunter&logoColor=white" alt="HeadHunter" />
 </a>
 
 <br/>  
